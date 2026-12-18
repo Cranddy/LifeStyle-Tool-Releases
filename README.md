@@ -1,0 +1,11 @@
+# LifeStyle Tool – Downloads
+
+Hier gibt es die fertigen Installer für das **LifeStyle Tool** (Windows): ein persönliches Management-Tool für Routinen, Kalender, Timer & Musik.
+
+## Installieren
+1. Rechts unter **Releases** die neueste Version öffnen.
+2. Unter **Assets** die Datei `LifeStyle-Tool_…_x64-setup.exe` herunterladen und ausführen.
+3. Falls Windows „Der Computer wurde durch Windows geschützt“ zeigt: **Weitere Informationen → Trotzdem ausführen** (die App ist nicht signiert).
+
+## Updates
+Die App aktualisiert sich selbst: **Einstellungen → Updates → Nach Updates suchen**.
