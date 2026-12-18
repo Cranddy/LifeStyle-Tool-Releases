@@ -1,4 +1,6 @@
-# LifeStyle Tool – Downloads
+<p align="center"><img src="logo.svg" width="120" alt="LifeStyle Tool Logo"></p>
+
+<h1 align="center">LifeStyle Tool – Downloads</h1>
 
 Hier gibt es die fertigen Installer für das **LifeStyle Tool** (Windows): ein persönliches Management-Tool für Routinen, Kalender, Timer & Musik.
 
