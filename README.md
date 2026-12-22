@@ -11,3 +11,7 @@ Hier gibt es die fertigen Installer für das **LifeStyle Tool** (Windows): ein p
 
 ## Updates
 Die App aktualisiert sich selbst: **Einstellungen → Updates → Nach Updates suchen**.
+
+## Häufige Fragen
+**Warum kann ich mich nicht mit SoundCloud anmelden?**
+SoundCloud gibt den Anmelde-Knopf nur Entwicklern mit bezahltem Abo (Artist Pro). LifeStyle Tool ist kostenlos, deshalb gibt es ihn vorerst nicht. SoundCloud-Links kannst du trotzdem ganz normal hinzufügen und abspielen.
